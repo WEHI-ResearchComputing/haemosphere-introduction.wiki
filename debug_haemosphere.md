@@ -7,4 +7,4 @@ If you have configured and launched the server by following the environment setu
 
 # How to add server output to the logs
 
-Link here
+[Check this document](https://wehieduau.sharepoint.com/:w:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Haemosphere%20Introduction/Technical%20Notes%20Semester%201%202024/Add%20server%20log%20to%20py.docx?d=w2ebf2feac97b4132a2ca27d72d6c2b4d&csf=1&web=1&e=dBFggq)
