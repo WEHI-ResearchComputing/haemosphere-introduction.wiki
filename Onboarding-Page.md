@@ -1,6 +1,12 @@
 
 # Aims
 
+Converting from python2 to python3
+Interaction between python and R -> improve performance
+
+# What have we done
+
+documentations
 
 ## What is the NECTAR
 
