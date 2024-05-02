@@ -3,7 +3,7 @@ Welcome to the haemosphere-introduction wiki!
 Table of Contents
 1. Overview
 2. Onboarding Page
-3. Current Progress
+3. Intakes' Progress
 4. Potential Improvements
 
 # 1. Overview
@@ -18,7 +18,7 @@ The current production haemosphere project is using Python 2, and is running on 
 
 
 
-# 3. Current Progress
+# 3. Intakes' Progress
 
 | Intake | Presentations | Key Takeaways | Documentations |
 |:--------|:--------|:---------------|:---------------|
