@@ -20,6 +20,8 @@ The current production haemosphere project is using Python 2, and is running on 
 
 ## [Set up guide on NECTAR](Set-up-guide)
 
+## [Debugging tips of Haemosphere](debug_haemosphere)
+
 
 # 3. Intakes' Progress
 
