@@ -2,14 +2,21 @@ Welcome to the haemosphere-introduction wiki!
 
 Table of Contents
 1. Overview
-2. Onboarding Pages
+2. Onboarding Page
 3. Current Progress
-4. Future Improvements
+4. Potential Improvements
 
 # 1. Overview
 Haemosphere.org is a publicly available database of blood cell gene expression. The haematopoietic research community is a diverse group which contains researchers with various levels of experience in analysing expression data, so we have created this resource to allow easy and fast access to the data for all researchers, and to provide access to the raw data for those who wish to follow up with their own analyses. The main function is that it helps researchers understand which genes are turned on in different blood cell types, by allowing to them to search for their favourite genes, view plots comparing cell types and download data and plots of interest.
 
 We would like to improve the use of this site for the research community by improving the user experience and making sure that it is robust and easy to maintain so that it will be available for the community long term.
+
+# 2. Onboarding Page
+
+# 3. Current Progress
+
+# 4. Potential Improvements
+
 
 # 2. [Onboarding page](Onboarding-Page)
 # 2. [PY3 converting Journey](PY3_converting_Journey)
