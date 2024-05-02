@@ -4,7 +4,6 @@ Table of Contents
 1. Overview
 2. Onboarding Page
 3. Intakes' Progress
-4. Potential Improvements
 
 # 1. Overview
 Haemosphere.org is a publicly available database of blood cell gene expression. The haematopoietic research community is a diverse group which contains researchers with various levels of experience in analysing expression data, so we have created this resource to allow easy and fast access to the data for all researchers, and to provide access to the raw data for those who wish to follow up with their own analyses. The main function is that it helps researchers understand which genes are turned on in different blood cell types, by allowing to them to search for their favourite genes, view plots comparing cell types and download data and plots of interest.
@@ -15,17 +14,22 @@ The current production haemosphere project is using Python 2, and is running on 
 
 # 2. Onboarding Page
 
+### 2.0. Requirements
+- WEHI Sharepoints account
+- [NECTAR](https://dashboard.rc.nectar.org.au/auth/login/?next=/) account
 
+## 2.1. [Setup production project in Python 2 using Docker on NECTAR]()
+
+## 2.2. [Setup production project in Python 3 on NECTAR]()
 
 
 # 3. Intakes' Progress
 
-| Intake | Presentations | Key Takeaways | Documentations |
-|:--------|:--------|:---------------|:---------------|
-|2024 SM1| Video <br> Slides | - <br> - <br> | [Technical Notes](https://wehieduau.sharepoint.com/:f:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Haemosphere%20Introduction/Technical%20Notes%20Semester%201%202024?csf=1&web=1&e=7h4r4R) |
+| Intake | Presentations | Key Takeaways | Documentations | Potential Improvemnets |
+|:--------|:--------|:---------------|:---------------|:---------------|
+|2024 SM1| [Video]() <br> [Slides]() | - <br> - <br> | [Technical Notes](https://wehieduau.sharepoint.com/:f:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Haemosphere%20Introduction/Technical%20Notes%20Semester%201%202024?csf=1&web=1&e=7h4r4R) | - <br> - <br> |
 
 
-# 4. Potential Improvements
 
 
 # 2. [Onboarding page](Onboarding-Page)
