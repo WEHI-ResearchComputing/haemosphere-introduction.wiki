@@ -11,6 +11,8 @@ Haemosphere.org is a publicly available database of blood cell gene expression. 
 
 We would like to improve the use of this site for the research community by improving the user experience and making sure that it is robust and easy to maintain so that it will be available for the community long term.
 
+The current production haemosphere project is using Python 2, and is running on the Melbourne Research Cloud. We want to migrate the current project into using Python 3. 
+
 # 2. Onboarding Page
 
 # 3. Current Progress
