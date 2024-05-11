@@ -1,6 +1,6 @@
 ### Prerequisite
 - WEHI Sharepoints account
-- [NECTAR](https://dashboard.rc.nectar.org.au/auth/login/?next=/) account
+- [NECTAR](NECTAR) account
 
 ## [Set up guide on NECTAR](Set-up-guide)
 
