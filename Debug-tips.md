@@ -1,5 +1,6 @@
 # Setup development environment
-Link here
+
+[VScode setup](https://wehieduau.sharepoint.com/:w:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Haemosphere%20Introduction/Technical%20Notes%20Semester%201%202024/04_SSH%20Remote%20Instructions.docx?d=w77f9c5e3ef9848a4add46930411b101c&csf=1&web=1&e=kFa7Bs)
 
 # How to show server logs
 
