@@ -15,10 +15,8 @@ The current production haemosphere project is using Python 2, and is running on 
 # 2. [Onboarding Page](Onboarding-page)
 
 
-
-
 # 3. Intakes' Progress
 
 | Intake | Presentations | Key Takeaways | Documentations | Potential Improvemnets |
 |:--------|:--------|:---------------|:---------------|:---------------|
-|2024 SM1| [Video]() <br> [Slides]() | - <br> - <br> | [Technical Notes](https://wehieduau.sharepoint.com/:f:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Haemosphere%20Introduction/Technical%20Notes%20Semester%201%202024?csf=1&web=1&e=7h4r4R) <br> Bug Testing Documentation is .... | - <br> - <br> |
+|2024 SM1| [Video]() <br> [Slides]() | -first  <br> -second <br> | [Technical Notes](https://wehieduau.sharepoint.com/:f:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Haemosphere%20Introduction/Technical%20Notes%20Semester%201%202024?csf=1&web=1&e=7h4r4R) <br> Bug Testing Documentation is .... | -first <br> -second <br> |
