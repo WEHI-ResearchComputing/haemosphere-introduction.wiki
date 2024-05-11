@@ -14,13 +14,7 @@ The current production haemosphere project is using Python 2, and is running on 
 
 # 2. Onboarding Page
 
-### Prerequisite
-- WEHI Sharepoints account
-- [NECTAR](https://dashboard.rc.nectar.org.au/auth/login/?next=/) account
 
-## [Set up guide on NECTAR](Set-up-guide)
-
-## [Debugging tips of Haemosphere](Debug-tips)
 
 
 # 3. Intakes' Progress
