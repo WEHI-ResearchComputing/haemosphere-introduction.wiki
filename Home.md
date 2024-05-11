@@ -19,11 +19,4 @@ The current production haemosphere project is using Python 2, and is running on 
 
 | Intake | Presentations | Key Takeaways | Documentations | Potential Improvements |
 |:--------|:--------|:---------------|:---------------|:---------------|
-|2024 SM1| [Video]() <br> [Slides]() | -first  <br> -second <br> | [Technical Notes](https://wehieduau.sharepoint.com/:f:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Haemosphere%20Introduction/Technical%20Notes%20Semester%201%202024?csf=1&web=1&e=7h4r4R) | Concurrent Issue: multi-user problem​
-
-Data Loading Problem: py3 speed – loading time​
-
-Introducing Pickle instead of h5​
-
-
-Data-public user.sqlite credentials: delete / encryption for data users​ |
+|2024 SM1| [Video]() <br> [Slides]() | -first  <br> -second <br> | [Technical Notes](https://wehieduau.sharepoint.com/:f:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Haemosphere%20Introduction/Technical%20Notes%20Semester%201%202024?csf=1&web=1&e=7h4r4R) | 1. Concurrent Issue: multi-user problem​ 2. Data Loading Problem: py3 speed – loading time​ 2.1 Introducing Pickle instead of h5​ 3. Data-public user.sqlite credentials: delete / encryption for data users​ |
