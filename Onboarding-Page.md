@@ -10,15 +10,16 @@
 
 ## 2. Deploy Python 2 version with Docker
 Python 2 version for the comparison on performance of different python version of the Haemosphere.
+
 [Python2 docker deploy manual](https://wehieduau.sharepoint.com/:w:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Haemosphere%20Introduction/Technical%20Notes%20Semester%201%202024/03_Depoly%20Python%202%20To%20NECTAR%20Manual.docx?d=w9217f6a39c8d481e9a365bcdac1f919e&csf=1&web=1&e=ErthST)
 
-Also, Team upload latest source code to this Github with branch named 'Python2_version'.
+The latest source code for Python 2 version has been uploaded to this Github with branch named 'Python2_version'.
 
 ## 3. Deploy Python 3 version
 
 [Deploy Python3](https://wehieduau.sharepoint.com/:w:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Haemosphere%20Introduction/Technical%20Notes%20Semester%201%202024/01_Deploy%20Python%203%20Code%20In%20NECTAR%20Server.docx?d=we879cbaf61a2441296cb63cf46c237ac&csf=1&web=1&e=WeMlTj)
 
-Also, the latest source code has been uploaded to this Github with Main branch.
+The latest source code for Python 3 has been uploaded to this Github with Main branch.
 
 ## 4. Debugging tips for the development 
 [Debugging tips of Haemosphere](Debug-tips)
