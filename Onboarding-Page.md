@@ -1,5 +1,5 @@
 # Prerequisite
-- WEHI Sharepoints account
+- WEHI Sharepoints account: After starting your intake to the WEHI internship, it will be provided by IT staffs of WEHI.
 - [NECTAR](NECTAR) account
 
 # Set up guide on NECTAR
