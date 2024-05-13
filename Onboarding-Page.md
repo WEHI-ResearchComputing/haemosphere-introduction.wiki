@@ -20,5 +20,5 @@ For the comparison of different python version of the Haemosphere, Team try to d
 
 Also, Team upload latest source code to this Github with Main branch.
 
-#$ 4. Debugging tips for the development 
+## 4. Debugging tips for the development 
 [Debugging tips of Haemosphere](Debug-tips)
