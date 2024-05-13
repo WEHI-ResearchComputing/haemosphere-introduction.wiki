@@ -17,7 +17,7 @@ The latest source code for Python 2 version has been uploaded to this Github wit
 
 ## 3. Deploy Python 3 version
 
-[Deploy Python3](https://wehieduau.sharepoint.com/:w:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Haemosphere%20Introduction/Technical%20Notes%20Semester%201%202024/01_Deploy%20Python%203%20Code%20In%20NECTAR%20Server.docx?d=we879cbaf61a2441296cb63cf46c237ac&csf=1&web=1&e=WeMlTj)
+[Python3 deploy manual](https://wehieduau.sharepoint.com/:w:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Haemosphere%20Introduction/Technical%20Notes%20Semester%201%202024/01_Deploy%20Python%203%20Code%20In%20NECTAR%20Server.docx?d=we879cbaf61a2441296cb63cf46c237ac&csf=1&web=1&e=WeMlTj)
 
 The latest source code for Python 3 has been uploaded to this Github with Main branch.
 
