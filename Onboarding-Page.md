@@ -1,6 +1,6 @@
 # Prerequisite
 - WEHI Sharepoints account: After starting your intake to the WEHI internship, it will be provided by IT staffs of WEHI.
-- [NECTAR](NECTAR) account
+- [NECTAR](https://dashboard.rc.nectar.org.au/auth/login/?next=/project/instances/)
 - [Docker](https://docs.docker.com/get-tarted/overview/#:~:text=Docker%20provides%20tooling%20and%20a,distributing%20and%20testing%20your%20application.)
 
 # Set up guide on NECTAR
